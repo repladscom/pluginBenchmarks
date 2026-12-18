@@ -3,7 +3,19 @@
   "mcpServers": {
     "replads": {
       "type": "streamable-http",
-      "url": "https://api.replads.com/mcp"
+      "url": "https://api.replads.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://api.replads.com/api/replads/oauth/authorize",
+            "tokenUrl": "https://api.replads.com/api/replads/oauth/token",
+            "registrationUrl": "https://api.replads.com/api/replads/oauth/register",
+            "client": { "mode": "dcr" },
+            "baseScopes": ["replads.read"]
+          }
+        }
+      }
     }
   }
 }
