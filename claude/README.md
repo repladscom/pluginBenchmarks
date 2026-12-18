@@ -1,17 +1,17 @@
-# replads
+# Replads Benchmarks for ChatGPT Ads
 
-Benchmarks for ads in ChatGPT, based on published advertiser reports. Ask what advertisers pay and what results they get: cost per click, cost per 1,000 impressions, click-through rate and daily budget, by country, industry and currency.
+Benchmarks for ChatGPT Ads, based on real campaign launches and updated weekly. Ask what advertisers pay and what results they get: cost per click, cost per 1,000 impressions, click-through rate and daily budget, by country, industry and currency.
 
 ## What you can ask
 
-- "What is the average CPC for ChatGPT ads in the United States?"
+- "What is the average CPC for ChatGPT Ads in the United States?"
 - "Compare CPM across industries in euros."
 - "My CTR is 1.2% in B2B software. Is that good?"
 
 ## Connect
 
 1. Install the plugin.
-2. Connect replads when asked. A replads page opens.
+2. Connect Replads when asked. A Replads page opens.
 3. Sign in or create an account with Google or email, then choose **Allow**.
 
 ## What the plugin contains
@@ -26,7 +26,7 @@ Benchmarks for ads in ChatGPT, based on published advertiser reports. Ask what a
 
 ## Data
 
-The plugin sends the selected filters (currency, country or region, industry) to the replads server, together with the access token of your replads account. It does not send your conversation or files, and it does not access your ad accounts. See the [privacy policy](https://web.replads.com/privacy-policy.html).
+The plugin sends the selected filters (currency, country or region, industry) to the Replads server, together with the access token of your Replads account. It does not send your conversation or files, and it does not access your ad accounts. See the [privacy policy](https://web.replads.com/privacy-policy.html).
 
 ## Support
 
