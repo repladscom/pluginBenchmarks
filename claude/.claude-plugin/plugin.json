@@ -2,7 +2,7 @@
   "name": "replads",
   "displayName": "Replads Benchmarks for ChatGPT Ads",
   "version": "1.0.0",
-  "description": "Benchmarks for ChatGPT Ads, including CPC, CPM, CTR, and budget, by country, industry, and currency. Based on real campaign launches and updated weekly.",
+  "description": "Benchmarks for ChatGPT Ads, including CPC, CPM, CTR, and budget, by country, industry, and currency. Based on real campaign launches and updated weekly. Ask what advertisers pay and what results they get, check whether your own CPC or CTR sits in the typical range, and estimate traffic for a planned budget. Read-only: it never accesses your ad accounts or changes campaigns.",
   "author": {
     "name": "Replads",
     "email": "info@replads.com",
@@ -12,11 +12,14 @@
   "repository": "https://github.com/ilya24551/pluginBenchmarks",
   "license": "CC-BY-NC-4.0",
   "keywords": [
-    "chatgpt-ads",
-    "openai-ads",
-    "openai-advertising",
-    "chatgpt-ads-manager",
-    "benchmarks"
+    "ChatGPT Ads",
+    "OpenAI Ads",
+    "OpenAI advertising",
+    "ChatGPT Ads Manager",
+    "advertising benchmarks",
+    "CPC",
+    "CPM",
+    "CTR"
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://web.replads.com/docs",
