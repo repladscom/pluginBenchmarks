@@ -18,12 +18,7 @@
     "chatgpt-ads-manager",
     "benchmarks"
   ],
-  "network": {
-    "hosts": [
-      "api.replads.com"
-    ]
-  },
-  "icon": "./assets/logo-512.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://web.replads.com/docs",
   "supportUrl": "https://web.replads.com/docs",
   "privacyPolicyUrl": "https://web.replads.com/privacy-policy.html",
