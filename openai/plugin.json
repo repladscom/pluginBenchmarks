@@ -38,8 +38,8 @@
           "Is a 1.2% CTR good for my brand?"
         ],
         "brandColor": "#06705C",
-        "composerIcon": "./assets/logo.svg",
-        "logo": "./assets/logo.svg"
+        "composerIcon": "./assets/replads-composer-icon-96.png",
+        "logo": "./assets/replads-logo-512.png"
       },
       "review": {
         "demo_recording_url": "https://youtu.be/cHWtLORzhIk",

@@ -7,6 +7,8 @@ for target in claude openai; do
   cp -R skills assets "$target/"
   cp LICENSE "$target/LICENSE"
 done
+# PNG logo and composer icon only for the ChatGPT plugin
+cp assets-openai/*.png openai/assets/
 find . -name .DS_Store -not -path './.git/*' -delete
 mkdir -p dist
 rm -f dist/replads-openai.zip
