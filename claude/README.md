@@ -1,6 +1,6 @@
 # Replads Benchmarks for ChatGPT Ads
 
-Benchmarks for ChatGPT Ads, based on real campaign launches and updated weekly. Ask what advertisers pay and what results they get: cost per click, cost per 1,000 impressions, click-through rate and daily budget, by country, industry and currency.
+Benchmarks for ChatGPT Ads (OpenAI Ads): CPC, CPM, CTR, and budget, by country, industry, and currency. Based on real campaign launches and updated weekly. Ask what advertisers pay for OpenAI advertising and what results they get. Check whether your own CPC or CTR sits in the typical range, and estimate traffic for a planned budget for ads in ChatGPT.
 
 ## What you can ask
 
