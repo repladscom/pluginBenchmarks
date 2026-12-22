@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.replads/benchmarks",
-  "title": "Replads Benchmarks for ChatGPT Ads",
-  "description": "Benchmarks for ads in ChatGPT: CPC, CPM, CTR and daily budget by country and industry.",
+  "title": "ChatGPT Ads Benchmarks MCP",
+  "description": "Benchmarks dataset for OpenAI Ads by Replads: CPC, CPM, CTR and daily budget by country and industry",
   "repository": {
     "url": "https://github.com/repladscom/pluginBenchmarks",
     "source": "github"
   },
   "websiteUrl": "https://replads.com",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "remotes": [
     {
       "type": "streamable-http",
